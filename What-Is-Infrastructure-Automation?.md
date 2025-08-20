@@ -3,7 +3,7 @@ In an era where businesses are rapidly transforming through digital advancements
 
 ## Introduction to Infrastructure Automation
 
-[IT infrastructure automation](https://www.msystechnologies.com/services/it-infrastructure-management-services/) uses software to create repeatable instructions and processes to replace or reduce human interaction with IT systems. This includes the automated provisioning, management, monitoring, and scaling of various infrastructure components like servers, networks, storage, and applications.
+[IT infrastructure automation](https://www.aziro.com/services/it-infrastructure-management-services/) uses software to create repeatable instructions and processes to replace or reduce human interaction with IT systems. This includes the automated provisioning, management, monitoring, and scaling of various infrastructure components like servers, networks, storage, and applications.
 
 By automating these processes, organizations can achieve greater efficiency, consistency, and speed in their IT operations, essential for meeting the demands of modern, dynamic business environments.
 
@@ -149,4 +149,4 @@ Are you ready to begin your journey toward a fully automated infrastructure? Sta
 
 Feel free to reach out or explore additional resources for insights and guidance on infrastructure automation. Your path to a more agile and responsive IT environment starts here.
 
-Reference Site - [What is infrastructure automation?](https://www.msystechnologies.com/blog/what-is-infrastructure-automation/)
+Reference Site - [What is infrastructure automation?](https://www.aziro.com/blog/what-is-infrastructure-automation/)
